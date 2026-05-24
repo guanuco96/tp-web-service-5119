@@ -1,0 +1,56 @@
+<div class="container mt-5">
+
+  <h1>TEXT TO SPEECH</h1>
+
+  <div class="mb-3">
+
+    <label>Texto</label>
+
+    <textarea
+      class="form-control"
+      [(ngModel)]="texto">
+    </textarea>
+
+  </div>
+
+  <div class="mb-3">
+
+    <label>Voz</label>
+
+    <select
+      class="form-select"
+      [(ngModel)]="voz">
+
+      <option
+        *ngFor="let v of voces"
+        [value]="v">
+
+        {{v}}
+
+      </option>
+
+    </select>
+
+  </div>
+
+  <button
+    class="btn btn-primary"
+    (click)="generar()">
+
+    Generar Audio
+
+  </button>
+
+  <hr>
+
+  <div *ngIf="audioUrl">
+
+    <audio controls>
+
+      <source [src]="audioUrl" type="audio/mpeg">
+
+    </audio>
+
+  </div>
+
+</div>

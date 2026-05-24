@@ -1,0 +1,76 @@
+<div class="container mt-5">
+
+  <h1>CONVERSOR DE MONEDAS</h1>
+
+  <div class="mb-3">
+
+    <label>Monto</label>
+
+    <input
+      type="number"
+      class="form-control"
+      [(ngModel)]="monto">
+
+  </div>
+
+  <div class="mb-3">
+
+    <label>Moneda origen</label>
+
+    <select
+      class="form-select"
+      [(ngModel)]="desde">
+
+      @for(moneda of monedas; track moneda){
+
+        <option [value]="moneda">
+
+          {{moneda}}
+
+        </option>
+
+      }
+
+    </select>
+
+  </div>
+
+  <div class="mb-3">
+
+    <label>Moneda destino</label>
+
+    <select
+      class="form-select"
+      [(ngModel)]="hacia">
+
+      @for(moneda of monedas; track moneda){
+
+        <option [value]="moneda">
+
+          {{moneda}}
+
+        </option>
+
+      }
+
+    </select>
+
+  </div>
+
+  <button
+    class="btn btn-primary"
+    (click)="convertir()">
+
+    Convertir
+
+  </button>
+
+  <hr>
+
+  <h3>
+
+    Resultado: {{resultado}}
+
+  </h3>
+
+</div>

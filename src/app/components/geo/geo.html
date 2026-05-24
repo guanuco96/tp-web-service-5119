@@ -1,0 +1,39 @@
+<div class="container mt-5">
+
+  <h1>DIVISIONES</h1>
+
+  <div class="row">
+
+    @for(d of divisiones; track d.id){
+
+      <div class="col-4 mb-3">
+
+        <div class="card p-3 h-100 shadow">
+
+          <h3>{{d.name}}</h3>
+
+          <p>
+
+            <strong>Pais:</strong>
+
+            {{d.country}}
+
+          </p>
+
+          <p>
+
+            <strong>Codigo:</strong>
+
+            {{d.isoCode}}
+
+          </p>
+
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</div>
